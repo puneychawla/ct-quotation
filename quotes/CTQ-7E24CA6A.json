@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "id": "CTQ-7E24CA6A",
+    "created_at": "2026-12-08T17:52:37.768Z",
+    "customer_name": "Test",
+    "agent_name": null,
+    "agent_phone": null,
+    "cover_image": null,
+    "source_name": "pasted text"
+  },
+  "package": {
+    "title": "3N Goa",
+    "destinations": [
+      "Goa"
+    ],
+    "duration": {
+      "nights": 3,
+      "days": 4
+    },
+    "route": [
+      {
+        "place": "Goa",
+        "nights": 3
+      }
+    ],
+    "package_type": "not_specified",
+    "departure_city": null,
+    "travel_dates": {
+      "start": null,
+      "end": null,
+      "note": "not_mentioned"
+    },
+    "travellers": {
+      "adults": null,
+      "children": null,
+      "infants": null,
+      "rooms": null
+    },
+    "theme_tags": [],
+    "overview": null
+  },
+  "pricing": {
+    "currency": "INR",
+    "headline_amount": 18500,
+    "headline_basis": "per person twin sharing",
+    "is_starting_price": false,
+    "total_amount": null,
+    "lines": [],
+    "taxes": "GST extra",
+    "validity": null,
+    "notes": []
+  },
+  "components": {
+    "flights": "not_included",
+    "hotels": "included",
+    "meals": "included",
+    "transfers": "included",
+    "sightseeing": "not_mentioned",
+    "visa": "not_mentioned",
+    "insurance": "not_mentioned",
+    "activities": "not_mentioned"
+  },
+  "flights": {
+    "summary": null,
+    "segments": []
+  },
+  "hotels": [
+    {
+      "place": "Goa",
+      "nights": 3,
+      "option_label": null,
+      "hotel_names": [
+        "Caravela Beach Resort"
+      ],
+      "or_similar": true,
+      "room_type": null,
+      "meal_plan": "breakfast",
+      "check_in": null,
+      "check_out": null,
+      "notes": null
+    }
+  ],
+  "itinerary": [],
+  "inclusions": [
+    {
+      "category": "Stay",
+      "items": [
+        "3 nights at Caravela Beach Resort or similar"
+      ]
+    },
+    {
+      "category": "Meals",
+      "items": [
+        "Breakfast"
+      ]
+    },
+    {
+      "category": "Transfers",
+      "items": [
+        "Airport transfers"
+      ]
+    }
+  ],
+  "exclusions": [
+    "Flights"
+  ],
+  "add_ons": [],
+  "important_notes": [],
+  "payment_terms": [],
+  "cancellation_policy": [],
+  "other_terms": [],
+  "missing_info": [
+    "Travel dates",
+    "Number of travellers",
+    "Itinerary"
+  ]
+}
