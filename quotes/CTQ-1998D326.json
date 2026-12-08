@@ -1,0 +1,305 @@
+{
+  "meta": {
+    "id": "CTQ-1998D326",
+    "created_at": "2026-12-08T17:34:36.005Z",
+    "customer_name": "Dhyey",
+    "agent_name": "Zala",
+    "agent_phone": "+917600054164",
+    "cover_image": null,
+    "source_name": "pasted text"
+  },
+  "package": {
+    "title": "Bali Bliss – Ubud & Seminyak Escape",
+    "destinations": [
+      "Ubud",
+      "Seminyak"
+    ],
+    "duration": {
+      "nights": 5,
+      "days": 6
+    },
+    "route": [
+      {
+        "place": "Ubud",
+        "nights": 2
+      },
+      {
+        "place": "Seminyak",
+        "nights": 3
+      }
+    ],
+    "package_type": "customizable",
+    "departure_city": "Mumbai",
+    "travel_dates": {
+      "start": "14 Feb 2027",
+      "end": "19 Feb 2027",
+      "note": null
+    },
+    "travellers": {
+      "adults": 2,
+      "children": 1,
+      "infants": 0,
+      "rooms": 1
+    },
+    "theme_tags": [],
+    "overview": null
+  },
+  "pricing": {
+    "currency": "INR",
+    "headline_amount": 74900,
+    "headline_basis": "per person",
+    "is_starting_price": false,
+    "total_amount": 202200,
+    "lines": [
+      {
+        "label": "Adult (twin sharing)",
+        "amount": 74900,
+        "basis": "per person"
+      },
+      {
+        "label": "Child with bed (8 yrs)",
+        "amount": 52400,
+        "basis": "per person"
+      }
+    ],
+    "taxes": "GST 5% & TCS as applicable",
+    "validity": "Rates valid till 31 Dec 2026",
+    "notes": [
+      "subject to availability at time of booking"
+    ]
+  },
+  "components": {
+    "flights": "included",
+    "hotels": "included",
+    "meals": "included",
+    "transfers": "included",
+    "sightseeing": "included",
+    "visa": "included",
+    "insurance": "included",
+    "activities": "included"
+  },
+  "flights": {
+    "summary": "Return flights in Economy with IndiGo",
+    "segments": [
+      {
+        "direction": "onward",
+        "from": "BOM",
+        "to": "DPS",
+        "date": "14 Feb",
+        "airline": "IndiGo",
+        "flight_number": "6E 1603",
+        "departure_time": "23:55",
+        "arrival_time": "08:40 (+1)",
+        "cabin": "Economy",
+        "baggage": "20kg check-in + 7kg cabin",
+        "note": null
+      },
+      {
+        "direction": "return",
+        "from": "DPS",
+        "to": "BOM",
+        "date": "19 Feb",
+        "airline": "IndiGo",
+        "flight_number": "6E 1604",
+        "departure_time": "09:45",
+        "arrival_time": "14:20",
+        "cabin": "Economy",
+        "baggage": null,
+        "note": null
+      }
+    ]
+  },
+  "hotels": [
+    {
+      "place": "Ubud",
+      "nights": 2,
+      "option_label": null,
+      "hotel_names": [
+        "Alaya Resort Ubud"
+      ],
+      "or_similar": true,
+      "room_type": "Deluxe Room",
+      "meal_plan": "Breakfast",
+      "check_in": null,
+      "check_out": null,
+      "notes": null
+    },
+    {
+      "place": "Seminyak",
+      "nights": 3,
+      "option_label": null,
+      "hotel_names": [
+        "The Haven Seminyak"
+      ],
+      "or_similar": true,
+      "room_type": "Superior Room",
+      "meal_plan": "Breakfast",
+      "check_in": null,
+      "check_out": null,
+      "notes": null
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Arrive Denpasar and transfer to Ubud",
+      "details": [
+        "Meet & greet, private transfer to Ubud.",
+        "Check-in, rest.",
+        "Evening free."
+      ],
+      "overnight": "Ubud",
+      "meals": []
+    },
+    {
+      "day": 2,
+      "title": "Kintamani volcano tour",
+      "details": [
+        "Kintamani volcano tour with Tegalalang Rice Terrace & coffee plantation.",
+        "Lunch at Kintamani included.",
+        "Swing ride on direct payment."
+      ],
+      "overnight": "Ubud",
+      "meals": [
+        "Lunch"
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Transfer to Seminyak via Tanah Lot",
+      "details": [
+        "Transfer Ubud to Seminyak via Tanah Lot temple (sunset)."
+      ],
+      "overnight": "Seminyak",
+      "meals": []
+    },
+    {
+      "day": 4,
+      "title": "Nusa Penida West tour",
+      "details": [
+        "Nusa Penida West tour by fast boat – Kelingking beach, Broken beach, Angel's Billabong.",
+        "Lunch included.",
+        "Tour subject to weather."
+      ],
+      "overnight": "Seminyak",
+      "meals": [
+        "Lunch"
+      ]
+    },
+    {
+      "day": 5,
+      "title": "Free day for leisure or shopping",
+      "details": [
+        "Full day free for leisure / shopping.",
+        "Optional: Uluwatu Kecak dance (INR 2,200 per person)."
+      ],
+      "overnight": "Seminyak",
+      "meals": []
+    },
+    {
+      "day": 6,
+      "title": "Departure",
+      "details": [
+        "Check-out, transfer to airport for flight back."
+      ],
+      "overnight": null,
+      "meals": []
+    }
+  ],
+  "inclusions": [
+    {
+      "category": "Flights",
+      "items": [
+        "Return flights as above"
+      ]
+    },
+    {
+      "category": "Stay",
+      "items": [
+        "5 nights hotel with daily breakfast"
+      ]
+    },
+    {
+      "category": "Meals",
+      "items": [
+        "2 lunches (Kintamani, Nusa Penida)"
+      ]
+    },
+    {
+      "category": "Transfers",
+      "items": [
+        "All transfers & sightseeing on private basis with English-speaking driver"
+      ]
+    },
+    {
+      "category": "Entry tickets",
+      "items": []
+    },
+    {
+      "category": "Insurance",
+      "items": [
+        "Travel insurance"
+      ]
+    },
+    {
+      "category": "Other",
+      "items": [
+        "Indonesia Visa on Arrival"
+      ]
+    }
+  ],
+  "exclusions": [
+    "Visa fees",
+    "Bali tourist levy IDR 150,000 per person (payable on arrival)",
+    "GST 5% & TCS as applicable",
+    "Anything not mentioned in inclusions"
+  ],
+  "add_ons": [
+    {
+      "label": "Upgrade to Pool Villa in Seminyak",
+      "price": 18500,
+      "basis": "total for 3 nights"
+    },
+    {
+      "label": "Uluwatu Kecak dance",
+      "price": 2200,
+      "basis": "per person"
+    }
+  ],
+  "important_notes": [],
+  "payment_terms": [
+    "25% advance to confirm, balance 21 days before departure."
+  ],
+  "cancellation_policy": [
+    {
+      "window": "30+ days before departure",
+      "charge": "25% of package cost"
+    },
+    {
+      "window": "15–29 days",
+      "charge": "50%"
+    },
+    {
+      "window": "within 14 days",
+      "charge": "no refund"
+    },
+    {
+      "window": "Airfare",
+      "charge": "non-refundable once ticketed"
+    }
+  ],
+  "other_terms": [],
+  "review_flags": [
+    {
+      "severity": "medium",
+      "field": "inclusions",
+      "message": "Inclusions list mentions 'Visa fees' under exclusions while inclusions list 'Indonesia Visa on Arrival'. Please check if visa cost is included or excluded."
+    },
+    {
+      "severity": "low",
+      "field": "package",
+      "message": "Neutralised supplier brand 'WanderNest' from the source text."
+    }
+  ],
+  "missing_info": []
+}
