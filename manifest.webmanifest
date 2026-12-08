@@ -1,0 +1,10 @@
+{
+  "name": "Cleartrip Holiday Quotation",
+  "short_name": "Cleartrip Quote",
+  "start_url": "./quote.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [{ "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
