@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "id": "sample-kashmir",
+    "created_at": "2026-12-08T10:00:00.000Z",
+    "customer_name": "Sample Customer",
+    "agent_name": "Cleartrip Holidays",
+    "agent_phone": null,
+    "cover_image": null,
+    "source_name": "Supplier PDF (sample)"
+  },
+  "package": {
+    "title": "Stunning Kashmir with Doodhpatri Special",
+    "destinations": ["Srinagar", "Pahalgam", "Gulmarg", "Sonmarg"],
+    "duration": { "nights": 7, "days": 8 },
+    "route": [
+      { "place": "Srinagar", "nights": 1 },
+      { "place": "Pahalgam", "nights": 2 },
+      { "place": "Gulmarg", "nights": 1 },
+      { "place": "Sonmarg", "nights": 1 },
+      { "place": "Srinagar", "nights": 2 }
+    ],
+    "package_type": "customizable",
+    "departure_city": null,
+    "travel_dates": { "start": null, "end": null, "note": null },
+    "travellers": { "adults": null, "children": null, "infants": null, "rooms": null },
+    "theme_tags": [],
+    "overview": "Houseboat stay on Dal Lake, a shikara ride, the Gulmarg Gondola (subject to ticket availability) and a day trip to Doodhpathri, the 'Valley of Milk'."
+  },
+  "pricing": {
+    "currency": "INR",
+    "headline_amount": 34590,
+    "headline_basis": "per adult",
+    "is_starting_price": true,
+    "total_amount": null,
+    "lines": [],
+    "taxes": "GST extra at the current rate",
+    "validity": "Hotels follow dynamic pricing; rates may change at the time of booking and must be re-checked for availability.",
+    "notes": [
+      "Price is based on the base category of hotel room and airline seat, irrespective of the package category chosen. Upgrades are available at an extra cost.",
+      "Hotel and transport rates are based on the current tariff and are subject to change without prior notice; revised rates will be charged extra."
+    ]
+  },
+  "components": {
+    "flights": "conflicting",
+    "hotels": "included",
+    "meals": "included",
+    "transfers": "included",
+    "sightseeing": "included",
+    "visa": "not_mentioned",
+    "insurance": "included",
+    "activities": "included"
+  },
+  "flights": {
+    "summary": "Return economy class airfare (listed in the Flights section, but 'Any Air or Rail fare' appears under exclusions — to be confirmed).",
+    "segments": []
+  },
+  "hotels": [
+    { "place": "Srinagar", "nights": 1, "option_label": "July–September", "hotel_names": ["The Olive Hotel", "Hotel Sapphire"], "or_similar": true, "room_type": null, "meal_plan": null, "check_in": null, "check_out": null, "notes": "Day 1 itinerary mentions an overnight stay at a houseboat." },
+    { "place": "Pahalgam", "nights": 2, "option_label": "July–September", "hotel_names": ["Royale Comfort", "Himalayn Hill", "River View"], "or_similar": true, "room_type": null, "meal_plan": null, "check_in": null, "check_out": null, "notes": null },
+    { "place": "Gulmarg", "nights": 1, "option_label": "July–September", "hotel_names": ["Hotel Zahgeer"], "or_similar": true, "room_type": null, "meal_plan": null, "check_in": null, "check_out": null, "notes": null },
+    { "place": "Sonmarg", "nights": 1, "option_label": "July–September", "hotel_names": ["Glacier Heights", "Hotel Divine Inn"], "or_similar": true, "room_type": null, "meal_plan": null, "check_in": null, "check_out": null, "notes": null },
+    { "place": "Srinagar", "nights": 2, "option_label": "July–September", "hotel_names": ["The Olive Hotel", "Hotel Sapphire"], "or_similar": true, "room_type": null, "meal_plan": null, "check_in": null, "check_out": null, "notes": null },
+    { "place": "Srinagar", "nights": 1, "option_label": "October–March 2027", "hotel_names": ["Royal Batoo"], "or_similar": true, "room_type": null, "meal_plan": null, "check_in": null, "check_out": null, "notes": "Day 1 itinerary mentions an overnight stay at a houseboat." },
+    { "place": "Pahalgam", "nights": 2, "option_label": "October–March 2027", "hotel_names": ["White Water Resort"], "or_similar": true, "room_type": null, "meal_plan": null, "check_in": null, "check_out": null, "notes": null },
+    { "place": "Gulmarg", "nights": 1, "option_label": "October–March 2027", "hotel_names": ["Hotel Zahgeer"], "or_similar": true, "room_type": null, "meal_plan": null, "check_in": null, "check_out": null, "notes": null },
+    { "place": "Sonmarg", "nights": 1, "option_label": "October–March 2027", "hotel_names": ["Glacier Heights"], "or_similar": true, "room_type": null, "meal_plan": null, "check_in": null, "check_out": null, "notes": null },
+    { "place": "Srinagar", "nights": 2, "option_label": "October–March 2027", "hotel_names": ["Royal Batoo"], "or_similar": true, "room_type": null, "meal_plan": null, "check_in": null, "check_out": null, "notes": null }
+  ],
+  "itinerary": [
+    { "day": 1, "title": "Arrive in Srinagar", "details": ["Welcome at Srinagar Airport by our representative / driver.", "Transfer to the houseboat and check in; relax for a while.", "Evening visit to Shalimar Bagh and Nishant Bagh.", "Shikara ride on Dal Lake.", "During the Tulip season, the Tulip Garden is added as additional sightseeing."], "overnight": "Houseboat, Srinagar", "meals": [] },
+    { "day": 2, "title": "Srinagar to Pahalgam (90 km, approx. 3 hrs)", "details": ["After buffet breakfast, drive to Pahalgam, in the Liddar valley — known for hiking, trekking and fishing, and the starting point of the annual Amarnath pilgrimage."], "overnight": "Hotel, Pahalgam", "meals": ["Breakfast", "Dinner"] },
+    { "day": 3, "title": "Pahalgam — Betaab Valley day trip", "details": ["After buffet breakfast, Betaab Valley tour.", "Leisure time and shopping at the local Pahalgam market on your own.", "The Betaab excursion is run by local taxis (Tavera / Sumo / Eeco) on a fixed schedule set by the Pahalgam Taxi Union."], "overnight": "Hotel, Pahalgam", "meals": ["Breakfast", "Dinner"] },
+    { "day": 4, "title": "Pahalgam to Gulmarg (139 km, approx. 4 hrs)", "details": ["After buffet breakfast, drive to Gulmarg, the 'Meadow of Flowers'.", "Gulmarg Gondola to Phase 1 (Khilanmarg), with views of the Pir Panjal range. Tickets are complimentary but not guaranteed — see Important notes.", "Sledge or snowmobile rides on the snow slopes are on direct payment basis.", "If heavy snowfall makes Gulmarg non-operational, the visit moves to Yusmarg."], "overnight": "Hotel, Gulmarg", "meals": ["Breakfast", "Dinner"] },
+    { "day": 5, "title": "Gulmarg to Sonmarg (125 km, approx. 4 hrs)", "details": ["After buffet breakfast, drive to Sonmarg, the 'Golden Meadow', in the Sind Valley.", "Pony ride up to Thajiwas Glacier (on direct payment basis and subject to operation) or sledge riding on snow (on direct payment)."], "overnight": "Hotel, Sonmarg", "meals": ["Breakfast", "Dinner"] },
+    { "day": 6, "title": "Sonmarg to Srinagar (80 km, approx. 2 hrs)", "details": ["After buffet breakfast, drive to Srinagar. Evening free for shopping."], "overnight": "Hotel, Srinagar", "meals": ["Breakfast", "Dinner"] },
+    { "day": 7, "title": "Doodhpathri excursion — 'Valley of Milk' (45 km, approx. 1.5 hrs each way)", "details": ["After buffet breakfast, day trip to Doodhpathri's green meadows and milky streams.", "Return to Srinagar and explore Badshah Chowk and Zaina Kadal Market for souvenirs."], "overnight": "Hotel, Srinagar", "meals": ["Breakfast", "Dinner"] },
+    { "day": 8, "title": "Depart Srinagar", "details": ["After breakfast, transfer to Srinagar Airport for your return flight."], "overnight": null, "meals": ["Breakfast"] }
+  ],
+  "inclusions": [
+    { "category": "Meals", "items": ["Daily breakfast", "06 complimentary dinners", "01 hi-tea on the lake (Kashmiri kahwa with vegetable pakora)", "01 Kashmiri lunch on the lake (subject to flight arrival time on Day 1)", "01 Kashmiri dinner"] },
+    { "category": "Activities", "items": ["Shikara ride on Dal Lake", "01 photograph during the shikara ride in Kashmiri attire", "Gondola ride (Phase 1) at Gulmarg — tickets subject to availability"] },
+    { "category": "Entry tickets", "items": ["Shalimar Bagh", "Nishant Bagh", "ABC Valley"] },
+    { "category": "Transfers", "items": ["Assistance on arrival", "Private chauffeur-driven vehicle", "All transfers and sightseeing by AC vehicle (AC is switched off in the hills)"] },
+    { "category": "Insurance", "items": ["Standard travel insurance for the duration of the tour (for age below 69 years)", "For guests aged 70 and above, or those extending their stay, additional insurance fees may apply"] },
+    { "category": "Other", "items": ["All currently applicable hotel taxes except GST"] }
+  ],
+  "exclusions": [
+    "Any air or rail fare",
+    "Any other meal not mentioned in the inclusions",
+    "Any other destination not mentioned in the itinerary",
+    "Any monument entrance fees, camera fees or guide charges",
+    "Any expenses of a personal nature",
+    "GST at the current rate"
+  ],
+  "add_ons": [
+    { "label": "Upgrade from sedan to MUV", "price": 12600, "basis": "per vehicle (Standard, Deluxe and Premium)" }
+  ],
+  "important_notes": [
+    "Gulmarg Gondola tickets are complimentary but not guaranteed: they can only be booked on the Jammu & Kashmir Cable Car Corporation portal (jammukashmircablecar.com), where availability is very limited, especially in summer peak times. If tickets are not available, alternative sightseeing (Buta Pathri) is arranged. Guests can also try for Tatkal tickets at the Gondola ticket windows.",
+    "During the Tulip season, the Tulip Garden is visited as additional sightseeing.",
+    "Rooms in the hills are non-AC; AC rooms are at extra charge.",
+    "Special requests (early check-in, smoking / non-smoking, views, floors, bed type, adjoining rooms) are subject to availability on arrival and cannot be guaranteed.",
+    "Only one extra bed / mattress is allowed per room; it may be a mattress on the floor where a proper extra bed isn't available.",
+    "Usual vehicles: AC sedan (Indigo / Etios / Dzire etc.) for 2–3 guests; SUV (Innova / Xylo / Ertiga etc.) for 4–6; Tempo Traveller for 7–9.",
+    "No refund for sightseeing or complimentary activities missed or not utilised for reasons beyond our control.",
+    "Monuments remain closed on public holidays and Sundays. National Park is closed around mid-June to mid-November.",
+    "Carry a valid photo ID (Passport / Voter ID / Driving Licence / Aadhaar; PAN card not accepted), shared at booking and carried on tour.",
+    "Meals are on a fixed-menu or buffet basis, not à la carte. MAP and AP plans exclude evening snacks, cold drinks, liquor, soups and desserts."
+  ],
+  "payment_terms": [
+    "Minimum booking deposit for India packages: ₹10,000, non-refundable and interest free.",
+    "50% of the tour cost is due 60 days before departure; 100% is due 30 days before departure (or by the invoice due date, whichever is earlier).",
+    "Delayed payments attract interest at 12% p.a., charged daily.",
+    "Payments within 10 days of departure must be by bank transfer or demand draft; cheques are not accepted. A dishonoured cheque costs ₹500 per instrument.",
+    "A PAN card copy is mandatory for payments above ₹50,000, or when the booking value exceeds ₹2,00,000.",
+    "All tour prices are exclusive of applicable taxes. Pay only into the company's designated bank account and insist on a receipt."
+  ],
+  "cancellation_policy": [
+    { "window": "45 days or more before departure", "charge": "10% of the tour cost + actual charges applicable" },
+    { "window": "44–30 days before departure", "charge": "20% of the tour cost + actual charges applicable" },
+    { "window": "29–15 days before departure", "charge": "25% of the tour cost + actual charges applicable" },
+    { "window": "15 days or less before departure", "charge": "100% of the tour cost + actual charges applicable" }
+  ],
+  "other_terms": [
+    "The cancellation policy applies to the total package cost. GST is payable over and above the cancellation charges.",
+    "In case of a restriction or health issue, no cancellation charge is levied on submission of documents; a credit note for the same amount is issued for future use.",
+    "Airline cancellation (wherever applicable) is charged as per airline policy.",
+    "We act only as an agent and are not liable for claims or expenses arising from circumstances beyond our control (accidents, flight delays or cancellations, force majeure, strikes, bandhs, VVIP movement, etc.). Alternate sightseeing will be arranged; no refund on hotel bookings for a discontinued itinerary, and any difference for alternate arrangements may be charged.",
+    "The itinerary may be shuffled, but all inclusions mentioned (or similar / alternate) are provided."
+  ],
+  "review_flags": [
+    { "severity": "high", "field": "components.flights", "message": "Source lists 'Return Economy Class Airfare' under Flights, but the exclusions say 'Any Air or Rail fare'. Confirm with the supplier whether flights are included before sending." },
+    { "severity": "high", "field": "pricing", "message": "Only a 'starting price' of ₹34,590 per adult is given. No travel dates, traveller count or total — confirm the final price for this customer." },
+    { "severity": "medium", "field": "inclusions.Entry tickets", "message": "'Entry Ticket for ABC Valley' is included, but ABC Valley does not appear anywhere in the itinerary." },
+    { "severity": "medium", "field": "hotels", "message": "Day 1 says overnight at a houseboat, but the hotel list shows The Olive Hotel / Hotel Sapphire (Jul–Sep) or Royal Batoo (Oct–Mar) for the first Srinagar night." },
+    { "severity": "medium", "field": "exclusions", "message": "Exclusions list 'Any monument entrance fees', while entry tickets for Shalimar Bagh, Nishant Bagh and ABC Valley are listed as included." },
+    { "severity": "medium", "field": "payment_terms", "message": "Deposit rows for Char Dham, Do Dham, Nepal, Bhutan and Sri Lanka, and the Char Dham helicopter cancellation table, were left out as they don't apply to this package." },
+    { "severity": "low", "field": "inclusions.Insurance", "message": "Insurance age limit is stated as 'below 69 yrs' in one place and '70 and above' pays extra in another — a 69-year-old is not covered by either statement." },
+    { "severity": "low", "field": "itinerary", "message": "Possible typos kept as written: 'Nishant Bagh' (likely Nishat Bagh, which the sightseeing list also uses) and 'Himalayn Hill'." },
+    { "severity": "low", "field": "other_terms", "message": "Supplier branding, contact details and 'Why choose us' content were removed; the supplier's name in the liability clause was replaced with 'we'." }
+  ],
+  "missing_info": [
+    "Travel dates",
+    "Number of travellers and rooms",
+    "Departure city",
+    "Total price for this booking",
+    "Flight details (airline, timings, baggage)",
+    "Room types and meal plan per hotel"
+  ]
+}
